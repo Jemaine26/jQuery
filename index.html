@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jemaine Jobog — Portfolio</title>
+  <meta name="description" content="Portfolio of Jemaine N. Jobog — Service Management student, Batangas State University.">
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+<!-- Animations -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+<!-- Custom Styles -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<!-- ScrollSpy -->
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="72">
+
+<script>
+  // Check if logged in
+  let currentUser = localStorage.getItem("loggedInUser");
+  if (!currentUser) {
+    window.location.href = "login.html";
+  } else {
+    // Welcome sa navbar
+    let navBrand = document.querySelector(".navbar-brand");
+    if (navBrand) {
+      navBrand.textContent = "Welcome, " + currentUser;
+    }
+    // Optional: Welcome sa About section
+    let aboutHeader = document.querySelector("#about h1");
+    if (aboutHeader) {
+      aboutHeader.innerHTML = "Welcome, <span class='name-highlight'>" + currentUser + "</span>";
+    }
+  }
+
+  // Logout
+  function logout() {
+    localStorage.removeItem("loggedInUser");
+    window.location.href = "login.html";
+  }
+</script>
+
+
+  <!-- ================= NAVBAR ================= -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+    <div class="container">
+      <!--Name -->
+      <a class="navbar-brand fw-bold" href="#about">My Portfolio</a>
+      <!-- menu button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- Menu -->
+      <div class="collapse navbar-collapse" id="navContent">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item">
+  <button class="btn btn-outline-light ms-3" onclick="logout()">Logout</button>
+</li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= ABOUT SECTION ================= -->
+  <section id="about" class="vh-100 d-flex align-items-center bg-light">
+    <div class="container text-center">
+      <!-- Profile photo -->
+      <img src="Images/profile.jpeg" alt="Jemaine Jobog" 
+           class="rounded-circle mb-4 shadow" 
+           style="width:200px; height:200px; object-fit:cover;">
+      
+      <!-- Intro text -->
+      <div class="intro-frame">
+        <h1 class="fw-bold">Hi, I’m <span class="name-highlight">Jemaine N. Jobog</span></h1>
+        <p class="lead">3rd Year Student,Major in Service Management at Batangas State University</p>
+        <p>I was born and raised in <strong>Taysan San Jose, Batangas</strong>, and I’m passionate about creativity, learning, and exploring how technology can be used to solve everyday problems.</p>
+        <p>Outside of academics, I enjoy watching <strong>K-dramas</strong>, reading <strong>Wattpad stories</strong>, and experimenting with <strong>visual design</strong>. Growing up with <strong>two brothers and two sisters</strong> taught me the value of patience, collaboration, and adaptability.</p>
+        <p>I see myself as someone who’s always curious and eager to learn. My dream is to build a career where I can combine service management with creativity, making a positive impact on people and communities.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS SECTION ================= -->
+  <section id="skills" class="d-flex align-items-center">
+    <div class="overlay"></div>
+    <div class="container content text-white">
+      <h2 class="text-center mb-5">💡My Skills💡</h2>
+      <p class="text-center mb-5">I’ve developed both <strong>soft skills</strong> and <strong>technical abilities</strong> that help me collaborate effectively and create meaningful digital solutions.</p>
+
+      <div class="row g-4">
+        <!-- Soft skills box -->
+        <div class="col-md-6">
+          <div class="p-4 bg-dark bg-opacity-50 rounded h-100">
+            <h5 class="fw-bold mb-3">🌟Soft Skills🌟</h5>
+            <ul class="list-unstyled">
+              <li>✔ Adaptability & Flexibility</li>
+              <li>✔ Time Management</li>
+              <li>✔ Teamwork & Collaboration</li>
+              <li>✔ Communication</li>
+            </ul>
+          </div>
+        </div>
+        <!-- Technical skills box -->
+        <div class="col-md-6">
+          <div class="p-4 bg-dark bg-opacity-50 rounded h-100">
+            <h5 class="fw-bold mb-3">💻Technical Skills💻</h5>
+            <ul class="list-unstyled">
+              <li>✔ Visual Design & Editing</li>
+              <li>✔ Basic Troubleshooting</li>
+              <li>✔ Learning from tutorials & guides</li>
+              <li>✔ HTML, CSS & Bootstrap for responsive design</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS SECTION ================= -->
+  <section id="projects" class="d-flex align-items-center">
+    <div class="overlay"></div>
+    <div class="container content text-white">
+      <h2 class="text-center mb-5">📂My Projects📂</h2>
+      <div class="row g-4">
+        <!-- Project 1 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow">
+            <img src="Images/activity1-2.jpg" class="card-img-top" alt="Activity 1 & 2">
+            <div class="card-body text-dark">
+              <h5 class="card-title">Activity 1 & 2 — Text Formatting & Tables</h5>
+              <p class="card-text">HTML project using K-pop groups (BTS, Seventeen) to showcase text formatting, tables, rows, and columns.</p>
+              <a href="https://jemaine26.github.io/ACTIVITY1-2/" target="_blank" class="btn btn-outline-primary">View</a>
+            </div>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow">
+            <img src="Images/activity3.jpg" class="card-img-top" alt="Activity 3">
+            <div class="card-body text-dark">
+              <h5 class="card-title">Activity 3 — Login & Registration</h5>
+              <p class="card-text">Login & registration forms styled with CSS, showing form design and validation basics.</p>
+              <a href="https://jemaine26.github.io/ACT3-Login/" target="_blank" class="btn btn-outline-primary">View</a>
+            </div>
+          </div>
+        </div>
+        <!-- Project 3 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow">
+            <img src="Images/activity4.jpg" class="card-img-top" alt="Activity 4">
+            <div class="card-body text-dark">
+              <h5 class="card-title">Activity 4 — Disney Landing Page</h5>
+              <p class="card-text">A Bootstrap-based responsive landing page showcasing Disney stories with a modern layout.</p>
+              <a href="https://jemaine26.github.io/ACT-4---Disney/" target="_blank" class="btn btn-outline-primary">View</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT SECTION ================= -->
+  <section id="contact" class="vh-100 d-flex align-items-center justify-content-center text-center">
+    <div class="overlay"></div>
+    <div class="container content text-center">
+      <div class="contact-frame">
+        <hr class="contact-line">
+        <h1 class="fw-bold contact-title mb-4">📩Contact📩</h1>
+      </div>
+
+      <p class="mb-5">I’d love to connect! 🤝 Feel free to reach out through any of the channels below.</p>
+
+      <div class="row justify-content-center">
+        <!-- Left column -->
+        <div class="col-md-6 mb-3">
+          <p>📧 <strong>Email:</strong> <a href="mailto:jemainejobog26@gmail.com">jemainejobog26@gmail.com</a></p>
+          <p>📱 <strong>Phone:</strong> <a href="tel:+639519634141">09519634141</a></p>
+          <p>💼 <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/jemainejobog" target="_blank">linkedin.com/in/jemainejobog</a></p>
+        </div>
+        <!-- Right column -->
+        <div class="col-md-6 mb-3">
+          <p>🐦 <strong>X (Twitter):</strong> <a href="https://x.com/JobogJemaine" target="_blank">x.com/JobogJemaine</a></p>
+          <p>📘 <strong>Facebook:</strong> <a href="https://www.facebook.com/share/16zdKghVBD/" target="_blank">facebook.com/jemainejobog</a></p>
+          <p>📸 <strong>Instagram:</strong> <a href="https://www.instagram.com/jemainejobog" target="_blank">instagram.com/jemainejobog</a></p>
+        </div>
+      </div>
+
+      <hr class="contact-line">
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="text-center py-3 bg-dark text-white">
+    <small>© <span id="year"></span> Jemaine N. Jobog | Batangas State University</small>
+  </footer>
+
+  <!-- Bootstrap JS bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS file -->
+  <script src="js/scripts.js"></script>
+</body>
+</html>

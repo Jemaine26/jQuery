@@ -1,0 +1,294 @@
+/* ===== GREETING OVERLAY ===== */
+#greetingOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  z-index: 9999;
+  padding: 20px;
+  background: url("https://wallpapers.com/images/hd/cartoon-forest-background-1920-x-1125-7nu11dbcxe97xg5j.jpg") no-repeat center center/cover;
+}
+
+#greetingOverlay::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.4);
+  z-index: -1;
+}
+
+.greeting-content {
+  max-width: 700px;
+  color: black;
+}
+
+#greetingOverlay h1,
+#greetingOverlay h3,
+#greetingOverlay p,
+#greetingOverlay h4 {
+  margin-bottom: 15px;
+}
+
+.greeting-name {
+  color: orangered;
+  font-weight: bold;
+}
+
+.name-highlight {
+  color: saddlebrown;
+  font-weight: bold;
+}
+
+/* ===== CONTACT LINES ===== */
+.contact-line {
+  border: none;
+  height: 3px;
+  background-color: black;
+  width: 80%;
+  margin: 30px auto;
+}
+
+#contact p,
+#contact a {
+  color: black;
+}
+
+/* ===== INTRO FRAME ===== */
+.intro-frame {
+  border-top: 3px solid #000;
+  border-bottom: 3px solid #000;
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px 40px;
+  text-align: center;
+}
+
+/* ===== GENERAL ===== */
+body {
+  font-family: 'Inter', sans-serif;
+  padding-top: 70px;
+  scroll-behavior: smooth;
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+section {
+  position: relative;
+  padding: 60px 0;
+  min-height: 100vh;
+  color: black;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.profile-photo {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+}
+
+#skills h2,
+#projects h2 {
+  color: black;
+  font-weight: 900;
+}
+
+#skills p {
+  color: black;
+}
+
+.contact-title {
+  color:black;
+}
+
+
+footer {
+  font-size: 0.9rem;
+}
+
+/* ===== BACKGROUNDS ===== */
+#about {
+  background-image: url('https://getwallpapers.com/wallpaper/full/2/5/a/954303-free-cartoon-backgrounds-2164x1293-for-samsung.jpg');
+}
+
+#skills {
+  background-image: url('https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/ffaf9231516629.56544977464d9.png');
+}
+
+#projects {
+  background-image: url('https://wallpapers.com/images/hd/cartoon-forest-background-1920-x-1125-7nu11dbcxe97xg5j.jpg');
+}
+
+#contact {
+  background-image: url('https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/cc4c5131516629.565451f6bd878.png');
+}
+
+/* ===== CONTACT LINKS ===== */
+#contact a {
+  position: relative;
+  display: inline-block;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+#contact a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0;
+  height: 2px;
+  background-color: #e1306c;
+  transition: width 0.3s ease;
+}
+
+#contact a:hover::after {
+  width: 100%;
+}
+
+#contact a[href^="mailto"]:hover,
+#contact a[href^="tel"]:hover,
+#contact a[href*="linkedin"]:hover,
+#contact a[href*="x.com"]:hover,
+#contact a[href*="facebook"]:hover,
+#contact a[href*="instagram"]:hover,
+#contact a[href*="github"]:hover {
+  color: #e1306c;
+}
+
+/* ===== SECTION ===== */
+#about::before,
+#skills::before,
+#projects::before,
+#contact::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255,255,255,0.5); /* puti na 50% transparent */
+  z-index: 1;
+}
+
+/* content */
+#about .container,
+#skills .container,
+#projects .container,
+#contact .container {
+  position: relative;
+  z-index: 2;
+}
+
+#projects .card {
+  max-width: 320px;  
+  margin: 0 auto;   
+}
+
+/* ===== AUTH PAGES ===== */
+.auth-body {
+  background: #f8f9fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.auth-card {
+  max-width: 400px;
+  width: 100%;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.auth-card h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+label.error {
+  color: red;
+  font-size: 0.9rem;
+}
+
+.success-msg {
+  color: green;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* ===== LOGIN & REGISTER BACKGROUND ===== */
+.auth-body {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+
+  /* Background image */
+  background: url("https://png.pngtree.com/background/20230403/original/pngtree-forest-beautiful-cartoon-background-picture-image_2273538.jpg")
+              no-repeat center center;
+  background-size: cover;
+}
+
+/* Overlay effect para hindi matingkad */
+.auth-body::before {
+  content: "";
+  position: absolute;
+  top: 0; 
+  left: 0;
+  width: 100%; 
+  height: 100%;
+  background: rgba(0,0,0,0.35);   /* dark transparent layer */
+  z-index: 0;
+}
+
+/* ===== LOGIN & REGISTER CARD ===== */
+.auth-card {
+  max-width: 400px;
+  width: 100%;
+  padding: 30px;
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.9); /* light semi-transparent white */
+  color: #000;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  z-index: 1;   /* para nasa ibabaw ng overlay */
+}
+
+.auth-card h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+label.error {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: 5px;
+}
+
+.success-msg {
+  color: green;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 10px;
+}
